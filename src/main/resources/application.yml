@@ -1,0 +1,27 @@
+server:
+  port: 8888
+  servlet:
+    context-path: /identity
+
+spring:
+  application:
+    name: authen-service
+  datasource:
+    url: "jdbc:mysql://82.112.230.174:3306/g_center"
+    driverClassName: "com.mysql.cj.jdbc.Driver"
+    username: datct
+    password: Giangnguyen@84
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+jwt:
+  signerKey: "1TjXchw5FloESb63Kc+DFhTARvpWL4jUGCwfGWxuG5SIf/1y/LgJxHnMqaF6A/ij"
+  valid-duration: 3600 # in second
+  refreshable-duration: 36000 # in seconds
+
+app:
+  services:
+    profile: http://localhost:8081/profile
